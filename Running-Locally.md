@@ -1,8 +1,7 @@
-The project can be run locally in a few steps. The project is composed of three services. 
+The project can be run locally in a few easy steps.  
+The project is composed of three services which you can run one or more of if you desire. 
 
-You can run one, two, or all three locally if you desire
-
-*Warning: this is resource intensive and might shorten your computer's lifespan*
+For example: Your signaling server and web client are hosted online somewhere, but in order for a user to start a virtual browser, they create it on their own machine and feed it the server's address. In that way they have an isolated browser environment that other people can control.
 
 ## 1. Install Dependencies 
 
@@ -16,11 +15,11 @@ There is no need to run `yarn` in the `services/virtual-browser` folder.
 
 Copy the contents of `example.env` to a file named simply `.env`. 
 
-See the wiki page on configurations for more information.
+See [the wiki on dotenv config](https://github.com/Khauri/Turtus/wiki/Configure-dotenv) for more information.
 
 ## 3. Build the turtus-browser image
 
-Run `yarn docker-build` inside of `services/virtual-browser`
+Run `yarn docker-build` inside of `services/virtual-browser` to build an image named `turtus-browser`
 
 ## 4. Launch the server and web client
 
@@ -29,3 +28,11 @@ You'll need two terminals for this.
 Run `yarn start` or `yarn build && yarn start` inside of `services/web`
 
 Run `yarn dev` or `yarn build && yarn start` inside of `services/server`
+
+## Troubleshooting
+
+**Q: The browser throws an error upon starting**
+
+First check to see if you have any hanging instances of the `turtus-browser` image running by typing `docker container ls` into your terminal. If so, type `docker container kill <container-id>`
+
+For some reason having multiple containers open locally causes Xvfb to report that there are no open display ports. Hopefully this will be resolved soon. 
