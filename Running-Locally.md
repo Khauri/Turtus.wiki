@@ -25,7 +25,7 @@ Run `yarn docker-build` inside of `services/virtual-browser` to build an image n
 
 You'll need two terminals for this.
 
-Run `yarn start` or `yarn build && yarn start` inside of `services/web`
+Run `yarn dev` or `yarn build && yarn start` inside of `services/web`
 
 Run `yarn dev` or `yarn build && yarn start` inside of `services/server`
 
