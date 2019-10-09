@@ -29,6 +29,10 @@ Run `yarn dev` or `yarn build && yarn start` inside of `services/web`
 
 Run `yarn dev` or `yarn build && yarn start` inside of `services/server`
 
+## 5. Done
+
+Everything should work out of the box pretty much. Hopefully this entire process can be simplified to one step in the future, potentially with the help of other docker commands.
+
 ## Troubleshooting
 
 **Q: The browser throws an error upon starting**
